@@ -1,0 +1,47 @@
+node_modules
+.next
+.env
+.env.local
+.env.*
+!.env.example
+!.env.local.example
+application-local.properties
+application-*.local.properties
+*.secret
+*.secrets
+*.key
+*.pem
+*.p12
+*.jks
+secrets/
+**/secrets/
+target
+dist
+build
+coverage
+*.tsbuildinfo
+.idea
+.vscode
+.DS_Store
+
+# Frontend
+frontend/node_modules
+frontend/.next
+frontend/out
+frontend/.turbo
+frontend/build
+
+# Backend
+backend/target
+backend/build
+backend/application-local.properties
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker/local data
+docker/data
